@@ -1,0 +1,58 @@
+Test cases
+Test Case 1 – Normal festival registration
+ID	Student	Category	Quantity	Status
+R101	Thor	Student	2	Paid
+R102	Alex	VIP	1	Paid
+R103	Sam	Regular	3	Unpaid
+
+Expected results:
+- Total registrations: 3
+- Valid registrations: 3
+- Duplicate registrations: 0
+- Paid registrations: 2
+- Unpaid registrations: 1
+- Revenue collected: ₹700
+- Pending payment: ₹600
+Test Case 2 – Duplicate registration ID
+ID	Student	Category	Quantity	Status
+R201	Rahul	Regular	2	Paid
+R202	Priya	VIP	1	Paid
+R201	Kiran	Student	3	Paid
+
+Expected results:
+- Total registrations: 3
+- Valid registrations: 2
+- Duplicate registrations: 1
+- Paid registrations: 2
+- Revenue collected: ₹900
+- Duplicate ID: R201 (third record excluded)
+Test Case 3 – All registrations unpaid
+ID	Student	Category	Quantity	Status
+R301	John	Regular	2	Unpaid
+R302	David	Student	3	Unpaid
+
+Expected results:
+- Paid registrations: 0
+- Unpaid registrations: 2
+- Revenue collected: ₹0
+- Pending payment: ₹700
+Test Case 4 – All ticket categories
+ID	Student	Category	Quantity	Status
+R401	Asha	Regular	2	Paid
+R402	Ravi	VIP	2	Paid
+R403	Kiran	Student	2	Paid
+
+Expected results:
+- Regular total: ₹400
+- VIP total: ₹1000
+- Student total: ₹200
+- Revenue collected: ₹1600
+- Pending payment: ₹0
+Test Case 5 – Invalid inputs
+Try entering:
+- Ticket category: Premium
+- Quantity: 0
+- Quantity: abc
+- Payment status: Pending
+- Empty student name
+Expected result: The program rejects invalid entries and requests valid details again.

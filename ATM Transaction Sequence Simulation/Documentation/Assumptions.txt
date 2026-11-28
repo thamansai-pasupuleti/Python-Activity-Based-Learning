@@ -1,0 +1,8 @@
+ Assumptions
+The original question does not specify exact account limits. We'll use these assumed rules for our assignment.
+Account rule	Assumed value
+Initial balance	₹25,000
+Maximum deposit per transaction	₹50,000
+Maximum withdrawal per transaction	₹10,000
+Maximum total withdrawals	₹20,000
+Minimum transaction amount	₹1

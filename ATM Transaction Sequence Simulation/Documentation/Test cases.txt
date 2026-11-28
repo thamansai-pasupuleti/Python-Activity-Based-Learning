@@ -1,0 +1,10 @@
+Test cases
+We'll test the ATM system under different conditions.
+
+Test Case 1 – Normal transactions
+
+Starting balance: ₹25,000.
+Transaction	Type	Amount	Expected balance
+1	Deposit	₹2,000	₹27,000
+2	Withdrawal	₹5,000	₹22,000
+3	Withdrawal	₹10,000	₹12,000

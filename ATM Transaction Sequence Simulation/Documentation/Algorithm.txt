@@ -1,0 +1,19 @@
+Algorithm
+1. Start the program.
+2. Define the initial balance and account limits.
+3. Create lists to store transaction details.
+4. Accept the number of transactions.
+5. Repeat for each transaction:
+   - Accept transaction type.
+   - Accept transaction amount.
+   - Validate the transaction amount.
+   - If it is a deposit, check the deposit limit and update the balance.
+   - If it is a withdrawal, check the available balance, per-transaction limit, and daily withdrawal limit.
+   - Reject invalid transactions.
+   - Store the transaction result.
+6. Calculate the total successful deposits.
+7. Calculate the total successful withdrawals.
+8. Count successful and rejected transactions.
+9. Display transaction history.
+10. Display the final account balance and transaction summary.
+11. Stop the program.

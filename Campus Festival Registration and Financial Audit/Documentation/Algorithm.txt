@@ -1,0 +1,14 @@
+Algorithm
+1. Start the program.
+2. Define ticket categories and their prices.
+3. Ask for the number of registrations.
+4. Collect registration details.
+5. Validate ticket category, quantity, and payment status.
+6. Calculate the total amount for each registration.
+7. Store registration details.
+8. Check for duplicate registration IDs.
+9. Separate valid registrations into paid and unpaid records.
+10. Calculate total collected revenue and pending payments.
+11. Display registration details.
+12. Generate the financial audit summary.
+13. Stop.

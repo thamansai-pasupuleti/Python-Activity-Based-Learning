@@ -1,0 +1,23 @@
+Assumptions
+The following are demonstration rules, not official college festival rates:
+Ticket category	Price per ticket
+Regular	₹200
+VIP	₹500
+Student	₹100
+
+Additional rules:
+- Each registration has an ID, student name, event, ticket category, quantity, and payment status.
+- Payment status must be Paid or Unpaid.
+- Ticket quantity must be greater than zero.
+- Only paid registrations contribute to collected revenue.
+- Unpaid registrations contribute to pending payments.
+- Duplicate registration IDs are reported as audit issues.
+- A duplicate record is not counted again in the financial totals.
+
+Important Python concepts used:
+- Dictionary: Stores ticket categories and their prices.
+- Tuple: Stores each registration record.
+- List: Stores multiple registrations.
+- Nested loops: Detect duplicate registration IDs.
+- continue: Skips duplicate records during financial calculations.
+- Conditions: Separates paid and unpaid registrations.
